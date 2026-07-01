@@ -1,0 +1,18 @@
+{
+  "name": "roblox-gen-puter",
+  "version": "2.0.0",
+  "description": "Roblox account generator using puter.js & claude-opus-4-6",
+  "main": "generator.js",
+  "scripts": {
+    "start": "node generator.js"
+  },
+  "dependencies": {
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "puppeteer": "^21.0.0",
+    "@heyputer/puter-js": "^1.0.0",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2"
+  }
+}
